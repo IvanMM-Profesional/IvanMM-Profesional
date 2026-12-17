@@ -1,17 +1,17 @@
 # Iván Miura Márquez
 
-**QA Lead · Test Manager | Consultor de IA aplicada e IA agéntica | Interlocución negocio–IT | Sector financiero**
+**QA Lead · Test Manager | Transformación digital e IA aplicada al negocio | Consultor de IA generativa y agéntica | Interlocución negocio–IT | Sector financiero**
 
 Barcelona
 
-> *QA Lead and Test Manager with 18 years in financial services and insurance, now designing governed AI-agent solutions.*
+> *QA Lead and Test Manager with 18 years in financial services and insurance, who led the digital transformation of his department and now applies generative and agentic AI to business processes.*
 > *Focus: human oversight, traceability and test automation for AI systems in regulated environments.*
 
 ---
 
 ## Presentación
 
-Trabajo en calidad de software desde 2016 y llevo dieciocho años en el sector financiero y asegurador. Mi papel ha sido siempre traducir necesidades de negocio en criterios verificables y hacer de puente entre los equipos de negocio y los de tecnología.
+Trabajo en calidad de software desde 2016 y llevo dieciocho años en el sector financiero y asegurador. Entre 2019 y 2024 fui manager de los equipos de Testing, Incidencias y Prestaciones y, desde 2023, lideré la transformación digital del departamento: digitalización de procesos manuales, implantación de nuevas herramientas y reorganización de roles y forma de trabajo. Mi papel ha sido siempre traducir necesidades de negocio en criterios verificables y hacer de puente entre los equipos de negocio y los de tecnología.
 
 Actualmente formo parte de la célula de IA de mi organización y soy el punto de contacto único (SPOC) en automatización de pruebas.
 
