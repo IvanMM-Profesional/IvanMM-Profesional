@@ -4,8 +4,8 @@
 
 Barcelona
 
-> *QA Lead and Test Manager with 18 years in financial services and insurance, who led the digital transformation of his department and now applies generative and agentic AI to business processes.*
-> *Focus: human oversight, traceability and test automation for AI systems in regulated environments.*
+> *QA Lead y Test Manager con 18 años en el sector financiero y asegurador. Lideré la transformación digital de mi departamento y ahora aplico la IA generativa y agéntica a los procesos de negocio.*
+> *Enfoque: supervisión humana, trazabilidad y automatización de pruebas para sistemas de IA en entornos regulados.*
 
 ---
 
