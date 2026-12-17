@@ -26,6 +26,10 @@ Mi línea de trabajo es la **IA agéntica gobernada**: sistemas en los que vario
 | [qcheck-revision-apps-ia](https://github.com/IvanMM-Profesional/qcheck-revision-apps-ia) | Revisión automática de aplicaciones en la que la IA solo lee y propone, y el veredicto lo decide código con reglas fijas. | Escaparate (código privado) |
 | [ia-agentica-caso-financiero](https://github.com/IvanMM-Profesional/ia-agentica-caso-financiero) | Caso de consultoría: rediseño de un proceso ficticio de solicitud de préstamo con tres agentes y aprobación humana final. | Código público |
 | [automatizacion-pruebas-playwright](https://github.com/IvanMM-Profesional/automatizacion-pruebas-playwright) | Automatización de pruebas web con Python y Playwright, con gobierno de la automatización y generación asistida de casos con revisión humana. | Código público |
+| [instalador-ia-local](https://github.com/IvanMM-Profesional/instalador-ia-local) | Instalador de IA local: diagnostica el equipo, recomienda el modelo según memoria y GPU y lo instala con verificación de integridad y consentimiento. | Escaparate (código privado) |
+| [noobscribe-transcripcion](https://github.com/IvanMM-Profesional/noobscribe-transcripcion) | Transcripción local de vídeo y audio a texto (TikTok, Instagram, YouTube y archivos del equipo) con Whisper. | Escaparate (código privado) |
+| [traductor-reuniones](https://github.com/IvanMM-Profesional/traductor-reuniones) | Transcripción y traducción de reuniones en directo, con revisión humana y acta en Markdown. Sin cuentas ni audio guardado. | Escaparate (código privado) |
+| [voces-e-imagenes-ia](https://github.com/IvanMM-Profesional/voces-e-imagenes-ia) | Estudio local de voces sintéticas y de generación de imágenes, con trazabilidad de licencias de cada resultado. | Escaparate (código privado) |
 
 ## Tecnología
 
