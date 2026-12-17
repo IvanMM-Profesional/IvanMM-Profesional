@@ -22,6 +22,7 @@ Mi línea de trabajo es la **IA agéntica gobernada**: sistemas en los que vario
 | Proyecto | Descripción | Tipo |
 |---|---|---|
 | [orquestador-agentes-ia](https://github.com/IvanMM-Profesional/orquestador-agentes-ia) | Orquestador de agentes de IA en servidor propio, con aprobación humana en cada paso, registro de cambios y vuelta atrás. | Escaparate (código privado) |
+| [requiro-crm-requerimientos](https://github.com/IvanMM-Profesional/requiro-crm-requerimientos) | CRM de requerimientos que propone las peticiones a partir de correos, Excel y actas, con reglas explicables y revisión humana. 100 % local. | Código público · [demo en vivo](https://ivanmm-profesional.github.io/requiro-crm-requerimientos/) |
 | [qcheck-revision-apps-ia](https://github.com/IvanMM-Profesional/qcheck-revision-apps-ia) | Revisión automática de aplicaciones en la que la IA solo lee y propone, y el veredicto lo decide código con reglas fijas. | Escaparate (código privado) |
 | [ia-agentica-caso-financiero](https://github.com/IvanMM-Profesional/ia-agentica-caso-financiero) | Caso de consultoría: rediseño de un proceso ficticio de solicitud de préstamo con tres agentes y aprobación humana final. | Código público |
 | [automatizacion-pruebas-playwright](https://github.com/IvanMM-Profesional/automatizacion-pruebas-playwright) | Automatización de pruebas web con Python y Playwright, con gobierno de la automatización y generación asistida de casos con revisión humana. | Código público |
